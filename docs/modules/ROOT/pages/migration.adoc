@@ -1,0 +1,49 @@
+= Migrating from quarkus-websockets
+
+include::./includes/attributes.adoc[]
+
+The `quarkus-websockets` and `quarkus-websockets-client` extensions used to be part of Quarkus itself.
+They have moved to the Quarkiverse and are not managed by the Quarkus BOM anymore.
+
+`quarkus update` applies all the changes described below automatically.
+
+NOTE: None of this applies to `quarkus-websockets-next`, which is a different extension and remains part of Quarkus.
+
+== Dependencies
+
+The coordinates have changed and a version is now required:
+
+[cols="1,1"]
+|===
+|Before |After
+
+|`io.quarkus:quarkus-websockets`
+|`io.quarkiverse.undertow-websockets:quarkus-undertow-websockets:{project-version}`
+
+|`io.quarkus:quarkus-websockets-client`
+|`io.quarkiverse.undertow-websockets:quarkus-undertow-websockets-client:{project-version}`
+|===
+
+The same applies to the `-deployment` artifacts, if you are developing an extension on top of these ones.
+
+== Packages
+
+The `io.quarkus.websockets` package has been renamed to `io.quarkiverse.undertow.websockets`.
+For instance, `io.quarkus.websockets.BearerTokenClientEndpointConfigurator` is now `io.quarkiverse.undertow.websockets.BearerTokenClientEndpointConfigurator`.
+
+The Jakarta WebSocket API (`jakarta.websocket`) is unchanged.
+
+== Configuration
+
+The configuration properties have a new prefix:
+
+[cols="1,1"]
+|===
+|Before |After
+
+|`quarkus.websocket.max-frame-size`
+|`quarkus.undertow-websockets.max-frame-size`
+
+|`quarkus.websocket.dispatch-to-worker`
+|`quarkus.undertow-websockets.dispatch-to-worker`
+|===

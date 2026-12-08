@@ -1,0 +1,18 @@
+name: Undertow WebSockets Client
+description: Client for WebSocket communication channel, implementing Jakarta WebSocket on top of Undertow
+metadata:
+  short-name: "undertow-websockets-client"
+  keywords:
+    - "websocket"
+    - "websockets"
+    - "web-socket"
+    - "web-sockets"
+    - "undertow"
+    - "http"
+    - "client"
+  guide: https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/
+  categories:
+    - "web"
+  status: "stable"
+  config:
+    - "quarkus.undertow-websockets."

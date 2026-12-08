@@ -1,0 +1,23 @@
+name: Undertow WebSockets
+description: WebSocket communication channel support, implementing Jakarta WebSocket on top of Undertow
+metadata:
+  short-name: "undertow-websockets"
+  keywords:
+    - "websocket"
+    - "websockets"
+    - "web-socket"
+    - "web-sockets"
+    - "undertow"
+    - "http"
+  guide: https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/
+  categories:
+    - "web"
+  status: "stable"
+  codestart:
+    name: undertow-websockets
+    languages:
+      - "java"
+      - "kotlin"
+    artifact: "io.quarkiverse.undertow-websockets:quarkus-undertow-websockets:codestarts:jar:${project.version}"
+  config:
+    - "quarkus.undertow-websockets."

@@ -1,0 +1,8 @@
+name: undertow-websockets-codestart
+ref: undertow-websockets
+type: code
+tags: extension-codestart
+metadata:
+  title: Undertow WebSockets
+  description: WebSocket communication channel starter code
+  related-guide-section: https://docs.quarkiverse.io/quarkus-undertow-websockets/dev/index.html
